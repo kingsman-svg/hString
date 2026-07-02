@@ -1,0 +1,3 @@
+/Users/secondlaw/Desktop/LN/cpp/projects/hstring 1.21/build/CMakeFiles/hstring.dir
+/Users/secondlaw/Desktop/LN/cpp/projects/hstring 1.21/build/CMakeFiles/edit_cache.dir
+/Users/secondlaw/Desktop/LN/cpp/projects/hstring 1.21/build/CMakeFiles/rebuild_cache.dir
